@@ -1,0 +1,8 @@
+test_analysis.py::test_duplicate PASSED                                  [ 14%]
+test_analysis.py::test_missing PASSED                                    [ 28%]
+test_analysis.py::test_invalid_score PASSED                              [ 42%]
+test_analysis.py::test_limits PASSED                                     [ 57%]
+test_analysis.py::test_groups PASSED                                     [ 71%]
+test_analysis.py::test_metrics PASSED                                    [ 85%]
+test_analysis.py::test_file_to_outputs PASSED                            [100%]
+============================= 7 passed in 10.20s ==============================
